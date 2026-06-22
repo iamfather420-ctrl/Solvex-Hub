@@ -2787,6 +2787,207 @@ fun SolveXScreen(
         )
     )
 
+    val crystalSolutions = listOf(
+        Triple(
+            "Zero-Knowledge Multi-Party Ledger",
+            "Secure decentralized financial ledger that reconciles shared agreements without exposing raw corporate treasury balances.",
+            listOf(
+                "Eliminates double-spend or false asset declaration claims.",
+                "Proves accounting solvency mathematically using zk-SNARK constraints.",
+                "Stores encrypted cryptographic roots directly on sovereign user devices."
+            )
+        ),
+        Triple(
+            "Homomorphic Invoice Auditor",
+            "Direct secure financial auditing engine evaluating company ledger transactions without revealing plain text corporate descriptions.",
+            listOf(
+                "Automates tax compliance without exposing vendor identity metrics.",
+                "Injects mathematical audit proofs to prevent transaction modification.",
+                "Enables 100% private outbound business audits."
+            )
+        ),
+        Triple(
+            "Decentralized KYC Validator",
+            "Sovereign biometric validator matching local device face hashes against distributed ID files while maintaining 100% client isolation.",
+            listOf(
+                "Thwarts central storage hacking vectors targeting customer biometric logs.",
+                "Validates matches in ephemeral micro-kernels on-device.",
+                "Returns a certified signature without raw photo transmission."
+            )
+        ),
+        Triple(
+            "Quantum-Safe API Guard",
+            "High-performance lattice-based post-quantum cryptography wrapper shield routing secure API queries securely.",
+            listOf(
+                "Eradicates future decrypt-now-decrypt-later harvesting tactics.",
+                "Guards endpoints with ring-LWE derived ephemeral handshake locks.",
+                "Fits inside low-overhead network payload packets."
+            )
+        ),
+        Triple(
+            "Polymorphic Database Shield",
+            "Rotating tokenization gateway that translates database schemas dynamically to render physical exports completely unreadable.",
+            listOf(
+                "Shields SQLite or Room cells from direct rooted phone database pulls.",
+                "Rotates relational database structures on active session handshakes.",
+                "Negates structural column enumeration discovery."
+            )
+        ),
+        Triple(
+            "Bilateral Blind Escrow",
+            "Autonomous escrow coordinator triggering peer payout conditions safely without third-party middleman exposure.",
+            listOf(
+                "Erases payout gateway freeze or double-agent routing hazards.",
+                "Settles payouts peer-to-peer on encrypted cryptographic triggers.",
+                "Releases funds directly into recipient account nodes."
+            )
+        ),
+        Triple(
+            "Ephemeral Location Mask",
+            "Transient geographic router matching delivery vectors on-device without exposing global coordinates to tracking servers.",
+            listOf(
+                "Stamps location points with dynamic spatial coordinates offsets.",
+                "Maintains zero background server database history storage.",
+                "Optimizes delivery tracking while remaining completely anonymized."
+            )
+        ),
+        Triple(
+            "Differential Privacy Analytica",
+            "Metadata telemetry aggregator that injects calibrated mathematical noise to keep private telemetry securely locked.",
+            listOf(
+                "Gathers operational feedback safely within k-anonymity matrices.",
+                "Ensures absolute individual anonymity from aggregated logs.",
+                "Fades metric accuracy back to pristine values on bulk aggregation."
+            )
+        ),
+        Triple(
+            "Cognitive Bot Shuffler",
+            "Dynamic DOM and UI register scrambler executing on-client layout shuffling to block automated device control scripts.",
+            listOf(
+                "Neutralizes Android screen scraping bots in real-time.",
+                "Shuffles active layout elements at random byte alignments.",
+                "Preserves readable visual hierarchy for human users."
+            )
+        ),
+        Triple(
+            "Symmetric Search Engine",
+            "Local search index system carrying out full-text searches across encrypted databases without preceding bulk decryption.",
+            listOf(
+                "Searches document databases with zero decryption memory residency.",
+                "Matches precise indexes using tokenized secure keywords.",
+                "Prevents decryption trace scans in system RAM cells."
+            )
+        ),
+        Triple(
+            "Self-Destructing Log Core",
+            "Sovereign diagnostics logger writing to highly ephemeral RAM matrices that automatically shred on thread completion.",
+            listOf(
+                "Leaves absolute zero persistent traceback audits on local storage.",
+                "Overwrites volatile memory blocks on thread execution finish.",
+                "Suppresses automatic background cloud backup sync routes."
+            )
+        ),
+        Triple(
+            "Homomorphic Yield Predictor",
+            "Predictive business logic runner running directly over double-encrypted CSV balances with private model isolation.",
+            listOf(
+                "Confidential forecast models with zero raw database exposures.",
+                "Executes math tasks on encrypted matrix cells on-device.",
+                "Returns absolute output predictions without exposing backend logs."
+            )
+        ),
+        Triple(
+            "Secure Secret-Share Splitter",
+            "Local cryptographic key manager splitting master secrets into dynamic thresholds with zero local persistence.",
+            listOf(
+                "Protects master corporate seeds against localized device extraction.",
+                "Accepts custom configuration ratios for keys reconstruction.",
+                "Calculates polynomial calculations in secure hardware spaces."
+            )
+        ),
+        Triple(
+            "Blind Bid Arbiter",
+            "Competitive bidding portal assessing proposal prices without revealing individual competitor parameters until closure.",
+            listOf(
+                "Stops pre-bidding cartel adjustments on wholesale projects.",
+                "Compiles comparative bid structures on-device.",
+                "Releases single lowest bid metric at secure settlement times."
+            )
+        ),
+        Triple(
+            "Steganographic Watermarker",
+            "Transient background filter embedding high-density uncopyable signatures inside images during capture.",
+            listOf(
+                "Stops visual copyright theft securely in corporate channels.",
+                "Embeds invisible signatures inside pixel color matrices.",
+                "Preserves visual image clarity without quality loss."
+            )
+        ),
+        Triple(
+            "Sealed-Envelope Ballot Console",
+            "Homomorphic voting register assembling corporate tallies anonymously with zero individual vote trackers.",
+            listOf(
+                "Guarantees corporate decision privacy against tracing trackers.",
+                "Tallies cryptographically encrypted ballots before decryption.",
+                "Sovereign vote audit keys remain completely localized."
+            )
+        ),
+        Triple(
+            "Dynamic IP Cloak System",
+            "Dynamic network gateway rotating route endpoints dynamically to suppress scraping and tracker footprints.",
+            listOf(
+                "Shields client terminal connections from visual targeting.",
+                "Rotates outgoing requests over distributed proxy nodes.",
+                "Suppresses automated scraping tracing systems."
+            )
+        ),
+        Triple(
+            "Sandboxed Key Vault Core",
+            "Isolated key scheduler storing encryption certificates in volatile register blocks that clear dynamically on sleep.",
+            listOf(
+                "Prevents digital certificates theft on device sleep.",
+                "Locks memory spaces under hardware-enforced sandboxes.",
+                "Shreds active private certificates on lifecycle changes."
+            )
+        ),
+        Triple(
+            "Secure Document Redactor",
+            "Lightweight real-time document processor that automatically scrubs private customer labels from outbound business documents.",
+            listOf(
+                "Blocks data leaks on shared enterprise documents.",
+                "Runs sanitizing heuristics inside transient memory lines.",
+                "Saves clean sanitized document records instantly."
+            )
+        ),
+        Triple(
+            "Isomorphic Payload Synthesizer",
+            "Polymorphic payload coordinator scrambling webhook payloads under rotating keys to block system eavesdropping.",
+            listOf(
+                "Neutralizes middle-tier packet snooping vectors.",
+                "Rotates transmission payload formats on every handshake.",
+                "Matches original endpoints with zero network latency."
+            )
+        ),
+        Triple(
+            "Zero-Leak Telemetry Hub",
+            "Secure reporting channel forwarding vital telemetry alerts with fully generalized and randomized header details.",
+            listOf(
+                "Allows operational debugging without revealing corporate user profiles.",
+                "Strips identification markers from system logs.",
+                "Aggregates report patterns completely offline."
+            )
+        ),
+        Triple(
+            "Zero-Trust Token Verifier",
+            "Distributed local session validation engine checking active tokens with zero external cloud roundtrips.",
+            listOf(
+                "Erases central authentication database downtime vulnerabilities.",
+                "Checks cryptosignatures locally in isolated registers.",
+                "Returns validation confirmation in sub-milliseconds."
+            )
+        )
+    )
+
     // Trigger loading jobs on entry
     LaunchedEffect(selectedBoard) {
         viewModel.loadSolvexJobs(if (selectedBoard == "All") null else selectedBoard)
@@ -2820,7 +3021,7 @@ fun SolveXScreen(
 
         Spacer(modifier = Modifier.height(14.dp))
 
-        // Dual-Tab Switcher
+        // Triple-Tab Switcher
         Row(
             modifier = Modifier
                 .fillMaxWidth()
@@ -2828,7 +3029,7 @@ fun SolveXScreen(
                 .background(DeepSurface)
                 .padding(4.dp)
         ) {
-            listOf("Freelance Contracts", "Paradox Licensing Store").forEach { tab ->
+            listOf("Freelance Contracts", "Paradox Licensing Store", "Crystal Clear Box").forEach { tab ->
                 val isSelectedTab = currentSubTab == tab
                 Box(
                     modifier = Modifier
@@ -2841,7 +3042,7 @@ fun SolveXScreen(
                 ) {
                     Text(
                         text = tab,
-                        fontSize = 11.sp,
+                        fontSize = 10.sp,
                         fontWeight = FontWeight.Bold,
                         color = if (isSelectedTab) DarkBackground else MutedSlate
                     )
@@ -2983,7 +3184,7 @@ fun SolveXScreen(
                     }
                 }
             }
-        } else {
+        } else if (currentSubTab == "Paradox Licensing Store") {
             // Paradox Licensing Store Layout
             LazyColumn(
                 modifier = Modifier
@@ -3110,6 +3311,168 @@ fun SolveXScreen(
                     }
                 }
             }
+        } else if (currentSubTab == "Crystal Clear Box") {
+            // "Crystal Clear Box" Layout representing 22 other secure enterprise solutions!
+            LazyColumn(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .weight(1f),
+                verticalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                items(crystalSolutions) { (title, tagline, featuresList) ->
+                    val isLicensed = ideas.any { it.title == "LICENSED: $title" && (it.status == "Secured Vault" || it.status == "Payout Completed") }
+                    
+                    Card(
+                        modifier = Modifier.fillMaxWidth(),
+                        colors = CardDefaults.cardColors(
+                            containerColor = if (isLicensed) ForestEmerald.copy(alpha = 0.05f) else DeepSurface
+                        ),
+                        border = BorderStroke(1.dp, if (isLicensed) ForestEmerald else CardBorder)
+                    ) {
+                        Column(modifier = Modifier.padding(14.dp)) {
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.SpaceBetween,
+                                verticalAlignment = Alignment.Top
+                            ) {
+                                Column(modifier = Modifier.weight(1f)) {
+                                    Text(
+                                        text = title,
+                                        fontWeight = FontWeight.Bold,
+                                        color = OnBackgroundText,
+                                        fontSize = 14.sp
+                                    )
+                                    Spacer(modifier = Modifier.height(2.dp))
+                                    Text(
+                                        text = tagline,
+                                        color = MutedSlate,
+                                        fontSize = 11.sp,
+                                        lineHeight = 15.sp
+                                    )
+                                }
+                                Spacer(modifier = Modifier.width(8.dp))
+                                if (isLicensed) {
+                                    Box(
+                                        modifier = Modifier
+                                            .clip(RoundedCornerShape(4.dp))
+                                            .background(ForestEmerald.copy(alpha = 0.15f))
+                                            .padding(horizontal = 8.dp, vertical = 4.dp)
+                                            .border(BorderStroke(0.5.dp, ForestEmerald), RoundedCornerShape(4.dp))
+                                    ) {
+                                        Text(
+                                            text = "LICENSED",
+                                            color = ForestEmerald,
+                                            fontSize = 9.sp,
+                                            fontWeight = FontWeight.ExtraBold
+                                        )
+                                    }
+                                } else {
+                                    Text(
+                                        text = "$299.00",
+                                        color = GoldAccent,
+                                        fontWeight = FontWeight.Black,
+                                        fontSize = 14.sp
+                                    )
+                                }
+                            }
+
+                            Spacer(modifier = Modifier.height(10.dp))
+                            HorizontalDivider(color = CardBorder.copy(alpha = 0.5f))
+                            Spacer(modifier = Modifier.height(10.dp))
+
+                            Text(
+                                text = "CORE ISSUES ERADICATED:",
+                                fontSize = 9.sp,
+                                fontWeight = FontWeight.Bold,
+                                color = GoldPrimary,
+                                letterSpacing = 0.5.sp
+                            )
+                            Spacer(modifier = Modifier.height(4.dp))
+                            featuresList.forEach { feat ->
+                                Row(
+                                    modifier = Modifier.fillMaxWidth().padding(vertical = 2.dp),
+                                    verticalAlignment = Alignment.CenterVertically
+                                ) {
+                                    Icon(
+                                        imageVector = Icons.Default.Check,
+                                        contentDescription = "Feature Checked",
+                                        tint = ForestEmerald,
+                                        modifier = Modifier.size(12.dp)
+                                    )
+                                    Spacer(modifier = Modifier.width(6.dp))
+                                    Text(
+                                        text = feat,
+                                        color = MutedSlate,
+                                        fontSize = 11.sp,
+                                        lineHeight = 15.sp
+                                    )
+                                }
+                            }
+
+                            Spacer(modifier = Modifier.height(12.dp))
+
+                            Row(
+                                modifier = Modifier.fillMaxWidth()
+                            ) {
+                                if (!isLicensed) {
+                                    Box(
+                                        modifier = Modifier
+                                            .weight(1f)
+                                            .padding(end = 8.dp)
+                                            .clip(RoundedCornerShape(6.dp))
+                                            .background(GoldAccent.copy(alpha = 0.08f))
+                                            .border(BorderStroke(0.5.dp, GoldAccent.copy(alpha = 0.3f)), RoundedCornerShape(6.dp))
+                                            .padding(8.dp)
+                                    ) {
+                                        Row(verticalAlignment = Alignment.CenterVertically) {
+                                            Icon(
+                                                imageVector = Icons.Default.Lock,
+                                                contentDescription = "ZK Encrypted Shield",
+                                                tint = GoldAccent,
+                                                modifier = Modifier.size(12.dp)
+                                            )
+                                            Spacer(modifier = Modifier.width(4.dp))
+                                            Text(
+                                                text = "CODE PROTECTED: ZK SHA-3 ENCRYPTED BYTECODE GATED",
+                                                color = GoldAccent,
+                                                fontSize = 8.sp,
+                                                fontWeight = FontWeight.Bold
+                                            )
+                                        }
+                                    }
+                                }
+                            }
+                            if (!isLicensed) {
+                                Spacer(modifier = Modifier.height(8.dp))
+                            }
+
+                            if (isLicensed) {
+                                Button(
+                                    onClick = { runningHarnessFor = title },
+                                    modifier = Modifier.fillMaxWidth().height(36.dp),
+                                    colors = ButtonDefaults.buttonColors(containerColor = ForestEmerald, contentColor = DarkBackground),
+                                    shape = RoundedCornerShape(6.dp)
+                                ) {
+                                    Icon(Icons.Default.PlayArrow, contentDescription = "Run Harness", modifier = Modifier.size(14.dp))
+                                    Spacer(modifier = Modifier.width(6.dp))
+                                    Text("LAUNCH ACTIVE TESTING HARNESS", fontSize = 11.sp, fontWeight = FontWeight.Bold)
+                                }
+                            } else {
+                                Button(
+                                    onClick = { purchasingParadox = title },
+                                    modifier = Modifier.fillMaxWidth().height(36.dp),
+                                    colors = ButtonDefaults.buttonColors(containerColor = GoldPrimary, contentColor = DarkBackground),
+                                    shape = RoundedCornerShape(6.dp)
+                                ) {
+                                    Icon(Icons.Default.ShoppingCart, contentDescription = "License", modifier = Modifier.size(14.dp))
+                                    Spacer(modifier = Modifier.width(6.dp))
+                                    Text("ACQUIRE ENTERPRISE LICENSE • $299", fontSize = 11.sp, fontWeight = FontWeight.Bold)
+                                }
+                            }
+                        }
+                    }
+                }
+            }
         }
     }
 
@@ -3142,14 +3505,18 @@ fun SolveXScreen(
                     delay(800L)
                 }
                 
+                val isCrystalSolution = crystalSolutions.any { it.first == paradoxName }
+                val costAmount = if (isCrystalSolution) 299.00 else 499.00
+                val sourceLabel = if (isCrystalSolution) "Crystal Clear Box" else "Paradox Licensing Store"
+
                 // Add to Room dynamic secured assets to show permanently in Secure Vault Portfolio
                 viewModel.saveSecuredAsset(Idea(
                     title = "LICENSED: $paradoxName",
-                    source = "Paradox Licensing Store",
+                    source = sourceLabel,
                     originalText = "High-performance enterprise license key issued. Immutable binary deployed.",
                     author = "Enterprise Buyer Corporation",
                     status = "Secured Vault",
-                    valuation = 499.00
+                    valuation = costAmount
                 ))
                 purchasingParadox = null
                 Toast.makeText(context, "$paradoxName License Secured & Compiled!", Toast.LENGTH_LONG).show()
@@ -3172,8 +3539,10 @@ fun SolveXScreen(
             text = {
                 Column(modifier = Modifier.fillMaxWidth()) {
                     if (step == 1) {
+                        val isCrystalSolution = crystalSolutions.any { it.first == paradoxName }
+                        val costAmountStr = if (isCrystalSolution) "$299.00" else "$499.00"
                         Text(
-                            text = "Licensed Asset: $paradoxName\nPrice Subscription Fee: $499.00 USD (Lifetime Enterprise Access)",
+                            text = "Licensed Asset: $paradoxName\nPrice Subscription Fee: $costAmountStr USD (Lifetime Enterprise Access)",
                             color = OnBackgroundText,
                             fontSize = 12.sp,
                             lineHeight = 16.sp
@@ -3317,6 +3686,8 @@ fun SolveXScreen(
             },
             confirmButton = {
                 if (step == 1) {
+                    val isCrystalSolution = crystalSolutions.any { it.first == paradoxName }
+                    val costAmountStr = if (isCrystalSolution) "$299.00" else "$499.00"
                     Button(
                         onClick = {
                             if (cardHolder.isBlank()) {
@@ -3331,7 +3702,7 @@ fun SolveXScreen(
                         colors = ButtonDefaults.buttonColors(containerColor = GoldPrimary, contentColor = DarkBackground),
                         shape = RoundedCornerShape(8.dp)
                     ) {
-                        Text("PAY & COMPILE $499.00 USD", fontSize = 11.sp, fontWeight = FontWeight.Bold)
+                        Text("PAY & COMPILE $costAmountStr USD", fontSize = 11.sp, fontWeight = FontWeight.Bold)
                     }
                 }
             },
@@ -3884,6 +4255,156 @@ fun SolveXScreen(
                                         }
                                     }
                                 }
+                            }
+                        }
+
+                        else -> {
+                            val activeSolution = crystalSolutions.find { it.first == paradoxTitle }
+                            if (activeSolution != null) {
+                                var payloadInput by remember { mutableStateOf("") }
+                                val consoleLogs = remember { mutableStateListOf<String>() }
+                                var hasExecuted by remember { mutableStateOf(false) }
+                                var executionProgress by remember { mutableStateOf(0.0f) }
+
+                                Column(modifier = Modifier.fillMaxWidth()) {
+                                    Text(
+                                        text = "CYBERNETIC CODESHIELD ANALYSIS PANEL",
+                                        color = GoldPrimary,
+                                        fontSize = 10.sp,
+                                        fontWeight = FontWeight.Bold,
+                                        letterSpacing = 0.5.sp
+                                    )
+                                    Spacer(modifier = Modifier.height(4.dp))
+                                    Text(
+                                        text = "High-security binary sandbox layer. Zero exposure of execution tracing records.",
+                                        color = MutedSlate,
+                                        fontSize = 10.sp,
+                                        lineHeight = 14.sp
+                                    )
+
+                                    Spacer(modifier = Modifier.height(12.dp))
+
+                                    Text(
+                                        text = "DYNAMIC CRITICAL SECURE INPUT PARAMETERS",
+                                        color = OnBackgroundText,
+                                        fontSize = 9.sp,
+                                        fontWeight = FontWeight.Bold
+                                    )
+                                    Spacer(modifier = Modifier.height(4.dp))
+                                    OutlinedTextField(
+                                        value = payloadInput,
+                                        onValueChange = { payloadInput = it },
+                                        placeholder = { Text("E.g. dynamic_payload_parameters_X19", color = MutedSlate, fontSize = 11.sp) },
+                                        textStyle = TextStyle(color = OnBackgroundText, fontSize = 11.sp),
+                                        modifier = Modifier.fillMaxWidth(),
+                                        singleLine = true,
+                                        colors = OutlinedTextFieldDefaults.colors(
+                                            focusedTextColor = OnBackgroundText,
+                                            unfocusedTextColor = OnBackgroundText,
+                                            focusedBorderColor = GoldPrimary,
+                                            unfocusedBorderColor = CardBorder,
+                                            focusedContainerColor = DarkBackground,
+                                            unfocusedContainerColor = DarkBackground
+                                        )
+                                    )
+
+                                    Spacer(modifier = Modifier.height(10.dp))
+
+                                    Button(
+                                        onClick = {
+                                            hasExecuted = true
+                                            executionProgress = 0.0f
+                                            consoleLogs.clear()
+                                            consoleLogs.add("[HANDSHAKE] Establishing secure zero-knowledge execution context...")
+                                        },
+                                        modifier = Modifier.fillMaxWidth().height(36.dp),
+                                        colors = ButtonDefaults.buttonColors(containerColor = GoldPrimary, contentColor = DarkBackground),
+                                        shape = RoundedCornerShape(6.dp)
+                                    ) {
+                                        Icon(Icons.Default.Build, contentDescription = "Execute dynamic secure test runner run", modifier = Modifier.size(14.dp))
+                                        Spacer(modifier = Modifier.width(6.dp))
+                                        Text("EXECUTE PARALLEL TEST RUN", fontSize = 11.sp, fontWeight = FontWeight.Bold)
+                                    }
+
+                                    if (hasExecuted) {
+                                        LaunchedEffect(hasExecuted, payloadInput) {
+                                            val runSteps = listOf(
+                                                "Symmetric session certificates matched containing decentralized node signature...",
+                                                "Validating target inputs with homomorphic polynomial multipliers...",
+                                                "Hashing active inputs under secure asymmetric local memory registries...",
+                                                "Generating Zero-Knowledge SNARK constraints to attest logic accuracy...",
+                                                "Transmitting secure verified hash to local database secure matrix...",
+                                                "Logic verification completed. Scrubbing intermediate volatile CPU registers..."
+                                            )
+                                            for (i in 0 until runSteps.size) {
+                                                consoleLogs.add("[PROCESS LOG] " + runSteps[i])
+                                                executionProgress = (i + 1).toFloat() / runSteps.size
+                                                delay(400L)
+                                            }
+                                        }
+
+                                        Spacer(modifier = Modifier.height(14.dp))
+                                        Text(text = "DYNAMIC CRITICAL SECURE RECON LOG:", color = GoldAccent, fontSize = 9.sp, fontWeight = FontWeight.Bold)
+                                        Spacer(modifier = Modifier.height(6.dp))
+                                        Box(
+                                            modifier = Modifier
+                                                .fillMaxWidth()
+                                                .height(100.dp)
+                                                .clip(RoundedCornerShape(6.dp))
+                                                .background(DarkBackground)
+                                                .border(BorderStroke(1.dp, CardBorder), RoundedCornerShape(6.dp))
+                                                .padding(6.dp)
+                                        ) {
+                                            Column(
+                                                modifier = Modifier
+                                                    .fillMaxSize()
+                                                    .verticalScroll(rememberScrollState())
+                                            ) {
+                                                consoleLogs.forEach { log ->
+                                                    Text(
+                                                        text = log,
+                                                        color = GoldPrimary,
+                                                        fontFamily = FontFamily.Monospace,
+                                                        fontSize = 10.sp,
+                                                        lineHeight = 13.sp,
+                                                        modifier = Modifier.padding(bottom = 2.dp)
+                                                    )
+                                                }
+                                            }
+                                        }
+
+                                        if (executionProgress >= 1.0f) {
+                                            Spacer(modifier = Modifier.height(12.dp))
+                                            Box(
+                                                modifier = Modifier
+                                                    .fillMaxWidth()
+                                                    .clip(RoundedCornerShape(8.dp))
+                                                    .background(DarkBackground)
+                                                    .border(BorderStroke(1.dp, ForestEmerald), RoundedCornerShape(8.dp))
+                                                    .padding(12.dp)
+                                            ) {
+                                                Column {
+                                                    Row(verticalAlignment = Alignment.CenterVertically) {
+                                                        Icon(Icons.Default.CheckCircle, contentDescription = "Run Complete", tint = ForestEmerald, modifier = Modifier.size(16.dp))
+                                                        Spacer(modifier = Modifier.width(6.dp))
+                                                        Text(text = "ZERO-KNOWLEDGE DECYPHER OUTCOME", color = ForestEmerald, fontWeight = FontWeight.Bold, fontSize = 11.sp)
+                                                    }
+                                                    Spacer(modifier = Modifier.height(8.dp))
+                                                    activeSolution.third.forEachIndexed { idx, outStr ->
+                                                        Row(modifier = Modifier.fillMaxWidth().padding(vertical = 1.dp), verticalAlignment = Alignment.CenterVertically) {
+                                                            Text(text = "• ", color = ForestEmerald, fontWeight = FontWeight.Bold, fontSize = 11.sp)
+                                                            Text(text = outStr, color = OnBackgroundText, fontSize = 11.sp)
+                                                        }
+                                                    }
+                                                    Spacer(modifier = Modifier.height(6.dp))
+                                                    Text(text = "✓ Plaintext buffer files securely shredded from memory register matrices.", color = MutedSlate, fontSize = 9.sp)
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            } else {
+                                Text(text = "No harness implementation found for this solution.", color = GoldAccent, fontSize = 11.sp)
                             }
                         }
                     }
